@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: basic-auth
+
+  threads:
+    virtual:
+      enabled: true
+  profiles:
+    active: local
+
+
+server:
+  port: 8888
